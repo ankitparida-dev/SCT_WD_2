@@ -314,7 +314,7 @@ const Stopwatch = () => {
         <div className="terminal-footer">
           <span>© 2026 CoderStopwatch </span>
           <span className="footer-git">
-            <i className="fab fa-github"></i> github.com/ankitparida-dev/SCT_WD_2.git
+            <i className="fab fa-github"></i> github.com/ankitparida-dev/Stopwatch.git
           </span>
         </div>
       </div>
