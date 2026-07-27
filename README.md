@@ -8,7 +8,7 @@
 
 ## ✨ Features
 
-### Core Functionality (Task 02 Requirements)
+### Core Functionality 
 - ✅ **Start Timer** - Begin counting time with precision
 - ✅ **Pause Timer** - Pause the stopwatch at any moment
 - ✅ **Reset Timer** - Reset to 00:00.00 and clear all laps
